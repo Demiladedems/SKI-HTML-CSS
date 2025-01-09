@@ -1,0 +1,13 @@
+
+body {
+    background-image: url("../img/Front\ menu.jpg");
+     }
+
+p {font-size: 18px;} 
+
+table, th, td,caption { 
+border: 2px solid gray; 
+background-color: white;
+text-decoration-color: black;
+} 
+
