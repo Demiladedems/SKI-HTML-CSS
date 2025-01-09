@@ -1,0 +1,41 @@
+body{
+    background-color: #DFF6F5;
+    font-family: Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 24px;
+    opacity: 0.75;
+    padding-top: 10%;
+
+}
+
+h1{
+    text-align: center;
+    background-image: url("../img/Background4.jpg");
+    flex-basis: 30%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    
+}
+
+nav{
+    justify-content: center;
+    display: flex;
+}
+
+nav ul{
+    background-color: #090e13;
+    list-style: none;
+    flex-basis: 30%;
+}
+
+nav ul li {
+    text-align: center;
+    padding: 25px;
+    color: #757575;
+    top: 50%;
+    border: 1px solid white;
+}
+
+nav ul li:hover a{
+    color: white;
+}
