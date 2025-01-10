@@ -1,1 +1,1 @@
-This folder will contain JavaScript assets for the app.
+this file will contain js assets
