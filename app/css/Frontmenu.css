@@ -40,7 +40,7 @@ nav ul li {
 nav ul li a {
     display: block; 
     padding: 10px 15px;
-    background-image: url(../img/brown-pixel-background-1575888278eNA.jpg);
+    background-color: bisque;
     text-decoration: none;
     text-align: center; 
     font-size: 50px; 
@@ -48,4 +48,5 @@ nav ul li a {
 
 nav ul li:hover a {
     color: white;
+    background-color: rgba(255, 228, 196, 0.553);
 }
